@@ -1,0 +1,28 @@
+import type { PHPlacePreset } from '../types/scrapbook';
+
+export const PH_PLACE_PRESETS: PHPlacePreset[] = [
+  { name: 'Intramuros, Manila', region: 'Metro Manila', lat: 14.5896, lng: 120.9747 },
+  { name: 'BGC, Taguig', region: 'Metro Manila', lat: 14.5508, lng: 121.0498 },
+  { name: 'Baguio City', region: 'Cordillera', lat: 16.4023, lng: 120.596 },
+  { name: 'Sagada, Mountain Province', region: 'Cordillera', lat: 17.0833, lng: 120.9 },
+  { name: 'San Juan, La Union', region: 'Ilocos Region', lat: 16.6598, lng: 120.3208 },
+  { name: 'Vigan, Ilocos Sur', region: 'Ilocos Region', lat: 17.5747, lng: 120.3869 },
+  { name: 'Batanes (Basco)', region: 'Cagayan Valley', lat: 20.4485, lng: 121.9708 },
+  { name: 'Baler, Aurora', region: 'Central Luzon', lat: 15.7586, lng: 121.5622 },
+  { name: 'Tagaytay, Cavite', region: 'CALABARZON', lat: 14.1153, lng: 120.9621 },
+  { name: 'Tanay, Rizal', region: 'CALABARZON', lat: 14.5597, lng: 121.3514 },
+  { name: 'Anilao, Batangas', region: 'CALABARZON', lat: 13.7606, lng: 120.9278 },
+  { name: 'Puerto Galera', region: 'MIMAROPA', lat: 13.5023, lng: 120.954 },
+  { name: 'El Nido, Palawan', region: 'MIMAROPA', lat: 11.1949, lng: 119.4013 },
+  { name: 'Coron, Palawan', region: 'MIMAROPA', lat: 11.9986, lng: 120.2043 },
+  { name: 'Legazpi, Albay', region: 'Bicol Region', lat: 13.1391, lng: 123.7438 },
+  { name: 'Boracay, Aklan', region: 'Western Visayas', lat: 11.9674, lng: 121.9248 },
+  { name: 'Iloilo City', region: 'Western Visayas', lat: 10.7202, lng: 122.5621 },
+  { name: 'Cebu City', region: 'Central Visayas', lat: 10.3157, lng: 123.8854 },
+  { name: 'Moalboal, Cebu', region: 'Central Visayas', lat: 9.9469, lng: 123.3987 },
+  { name: 'Panglao, Bohol', region: 'Central Visayas', lat: 9.5789, lng: 123.7469 },
+  { name: 'Siquijor Island', region: 'Central Visayas', lat: 9.205, lng: 123.515 },
+  { name: 'Siargao Island', region: 'Caraga', lat: 9.8482, lng: 126.0458 },
+  { name: 'Camiguin Island', region: 'Northern Mindanao', lat: 9.1732, lng: 124.7299 },
+  { name: 'Davao City', region: 'Davao Region', lat: 7.1907, lng: 125.4553 },
+];

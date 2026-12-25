@@ -1,0 +1,184 @@
+.keepsake-paper {
+  --ks-ink: #382b22;
+  --ks-muted: #6e5a4b;
+  --ks-paper: #fffaf0;
+  --ks-field: #fffdf8;
+  --ks-line: #d4bc96;
+  --ks-glaze: #9066310d;
+  --ks-accent: #99442d;
+  --ks-green: #2f5233;
+  color: var(--ks-ink);
+  background: var(--ks-paper);
+  border: 1px solid var(--ks-line);
+  border-radius: 20px;
+  min-width: 0;
+  width: 100%;
+  box-shadow: 0 3px 8px #382b2208;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.dark .keepsake-paper {
+  --ks-ink: #f6efe2;
+  --ks-muted: #d4bc96;
+  --ks-paper: #302923;
+  --ks-field: #211b18;
+  --ks-line: #6f5d4d;
+  --ks-glaze: #ffddab0a;
+  --ks-accent: #fbb69d;
+  --ks-green: #b1daad;
+}
+.keepsake-paper svg { flex-shrink: 0; }
+.keepsake-paper :is(button, a, summary) { cursor: pointer; }
+.keepsake-paper :is(button, a, summary):hover { color: var(--ks-accent); }
+.keepsake-paper :is(button, input):disabled { cursor: default; opacity: .6; }
+.keepsake-paper :is(p, small) { font-size: 13px; color: var(--ks-muted); font-weight: 500; }
+.keepsake-paper [role="alert"] { color: var(--ks-accent); }
+.keepsake-paper summary { list-style: none; display: flex; align-items: center; gap: 12px; }
+.keepsake-paper summary::-webkit-details-marker { display: none; }
+.keepsake-paper details[open] > summary > .ks-chevron { transform: rotate(180deg); }
+.ks-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  padding: 20px 0;
+  border-radius: 20px 20px 0 0;
+  background: radial-gradient(var(--ks-glaze) 1px,transparent 1px) 0 0/12px 12px;
+}
+.ks-stats > div { text-align: center; display: flex; flex-direction: column-reverse; }
+.ks-stats div + div { border-left: 1px dashed var(--ks-line); }
+.ks-stats dt { color: var(--ks-muted); font-size: 12px; font-weight: 600; }
+.ks-stats dd { font-family: var(--font-display); color: var(--ks-green); font-size: 26px; font-weight: 700; }
+.ks-chapter { border-top: 1px solid var(--ks-line); }
+.ks-chapter > summary { padding: 14px 18px; }
+.ks-chapter > summary > svg:first-child { color: var(--ks-accent); }
+.ks-chapter:nth-of-type(odd) > summary > svg:first-child { color: var(--ks-green); }
+.ks-content, .ks-form {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0,1fr);
+}
+.ks-content { padding: 4px 16px 18px; }
+.ks-form {
+  padding: 14px;
+  background-color: var(--ks-glaze);
+  border: 1px dashed var(--ks-line);
+  border-radius: 14px;
+}
+.ks-form label { font-size: 13px; font-weight: 700; }
+.ks-form .ks-check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.ks-check input { width: 18px; height: 18px; accent-color: #2f5233; }
+.ks-content :is(input:not([type="checkbox"]), select, textarea) {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  min-height: 44px;
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid var(--ks-line);
+  background-color: var(--ks-field);
+  padding: 8px 10px;
+  border-radius: 10px;
+  display: block;
+  text-align: left;
+}
+.ks-form :is(input:not([type="checkbox"]), select, textarea) { margin-top: 5px; }
+.ks-row, .ks-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ks-row { border-bottom: 1px dashed var(--ks-line); padding-bottom: 8px; }
+.ks-row > .ks-text { flex: 1 1 110px; }
+.ks-text, .ks-icon, .ks-action {
+  display: inline-flex;
+  gap: 8px;
+  min-height: 44px;
+  align-items: center;
+  font-weight: 700;
+  text-align: left;
+}
+.ks-icon { color: var(--ks-muted); min-width: 44px; justify-content: center; }
+.ks-action {
+  font-size: 13px;
+  text-align: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border: 1px solid var(--ks-line);
+  border-radius: 12px;
+  background-color: var(--ks-field);
+}
+.ks-action.ks-primary { color: white; border-color: transparent; background-color: #2f5233; }
+.ks-action.ks-primary:hover { color: white; background-color: #3c673f; }
+.ks-action.ks-danger { color: var(--ks-accent); }
+.ks-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ks-accent);
+}
+.ks-highlights { padding: 16px; }
+.ks-memory {
+  display: flex;
+  width: 100%;
+  text-align: left;
+  gap: 13px;
+  padding: 12px 0 2px;
+  align-items: center;
+  color: var(--ks-ink);
+}
+.ks-photo {
+  width: 56px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  color: #99442d;
+  border: 3px solid white;
+  border-bottom-width: 8px;
+  box-shadow: 0 1px 4px #39281e44;
+  background-color: #eddcc2;
+  transform: rotate(-3deg);
+}
+.ks-photo img { width: 50px; height: 49px; object-fit: cover; }
+.ks-envelope {
+  background: var(--ks-glaze);
+  border: 1px dashed var(--ks-line);
+  padding: 9px 11px;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 5px;
+}
+.ks-envelope > :first-child { flex: 1 1 130px; }
+.ks-envelope summary { justify-content: space-between; min-height: 44px; }
+.ks-envelope summary svg, .ks-envelope > span:first-child svg { color: var(--ks-accent); }
+.ks-letter {
+  white-space: pre-wrap;
+  font: 19px/30px var(--font-hand);
+  background: repeating-linear-gradient(transparent,transparent 29px,var(--ks-line) 30px);
+  margin-top: 12px;
+  padding-bottom: 10px;
+}
+.ks-stamps { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(110px,100%),1fr)); gap: 15px; padding: 6px 0; }
+.ks-stamp {
+  width: 100%;
+  max-width: 152px;
+  justify-self: center;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  text-align: center;
+  min-height: 114px;
+  gap: 4px;
+  color: var(--ks-accent);
+  border: 3px double currentColor;
+  outline: 1px dashed currentColor;
+  outline-offset: 3px;
+  padding: 12px;
+  border-radius: 35%;
+  transform: rotate(-2deg);
+}
+.ks-stamp:nth-child(even) { color: var(--ks-green); transform: rotate(2deg); border-radius: 50%; }
+.ks-stamp span { font: 600 11px/1.3 monospace; text-transform: uppercase; }
+.ks-stamp[aria-pressed="true"] { background-color: var(--ks-glaze); outline-style: solid; }
+.ks-stamp:focus-visible { outline: 3px solid var(--ks-accent); }
